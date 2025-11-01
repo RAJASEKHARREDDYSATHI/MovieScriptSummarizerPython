@@ -1,0 +1,12 @@
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\Application.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\config\SecurityConfig.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\model\Summary.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\model\User.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\repo\SummaryRepository.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\repo\UserRepository.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\service\AuthService.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\service\NlpService.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\web\AuthController.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\web\dto\AuthDtos.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\web\dto\UploadDtos.java
+C:\Users\sathi\OneDrive\Desktop\Project1(Movie)\backend\src\main\java\com\moviesummarizer\web\SummaryController.java
